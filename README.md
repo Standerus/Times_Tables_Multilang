@@ -6,9 +6,8 @@ The programme includes a basic user login system and tracks user statistics usin
 ## Features
 
 - User login system using a text file (`users.txt`).
-- Displays and practices the twelve times tables.
+- Display and practice the twelve times tables.
 - Stores and retrieves user statistics from a file.
-- Console-based and easy to run for beginners learning C++ and file handling.
 
 ## Requirements
 
