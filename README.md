@@ -1,7 +1,7 @@
 # Twelve Times Tables C++ Project
 
 A console-based times tables application written in C++ for primary school teachers and pupils.  
-The programme includes a basic user login system and tracks user statistics using a text file.
+The programme includes a basic user login system and tracks user statistics using a text file. Developed in Embarcadero Dev++.
 
 ## Features
 
