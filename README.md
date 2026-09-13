@@ -1,4 +1,4 @@
-# OOP Maths Learning C++ Project
+# OOP C++ Project
 
 A console-based maths learning and quiz application written in C++ for primary school teachers and pupils.
 
