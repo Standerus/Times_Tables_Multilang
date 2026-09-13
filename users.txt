@@ -1,0 +1,4 @@
+Teacher thr 1234 1 0 0 0 None 0 0
+firstPupil pplI 2345 2 15 4 33 thr 2 1
+secondPupil pplII 3456 2 20 4 58 thr 4 2
+thirdPupil pplIII 4567 2 18 4 18 thr 8 1
