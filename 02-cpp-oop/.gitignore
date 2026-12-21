@@ -1,0 +1,4 @@
+*.exe
+*.o
+*.obj
+tmp_attempts_list.txt
