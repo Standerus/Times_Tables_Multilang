@@ -640,7 +640,7 @@ void Pupil::updateFileRecord()      // update this pupil's record in users file
 		return;
 	}
 
-	for (i = 0; i < allUsers.size(); i++)      // write all records back to the original file
+	for (i = 0; i < (int)allUsers.size(); i++)      // write all records back to the original file
 	{
 		fout << allUsers[i].userFirstName << ' ' << allUsers[i].userUserName << ' '
 		     << allUsers[i].userPassword << ' ' << allUsers[i].userLevel << ' '
@@ -648,7 +648,7 @@ void Pupil::updateFileRecord()      // update this pupil's record in users file
 		     << allUsers[i].userDojoPoints << ' ' << allUsers[i].userTeacher << ' '
 		     << allUsers[i].userClassRoom << ' ' << allUsers[i].userQuizType;
 
-		if (i < allUsers.size() - 1)      // avoid extra blank line at end of file
+		if (i < (int)allUsers.size() - 1)      // avoid extra blank line at end of file
 		{
 			fout << endl;
 		}

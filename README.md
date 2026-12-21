@@ -24,6 +24,8 @@ Each version is a maths learning and quiz application for primary school pupils:
 
 Each folder has its own README with build or run instructions, file formats and demo accounts.
 
+Versions 1 and 2 keep passwords as plain text in `users.txt`, as I wrote them at the time; version 3 was where I switched to MD5 hashes. All accounts in these files are demo data only.
+
 Version 1 was written in Dev-C++ on Windows and uses the Windows-only `itoa` function, so it compiles on Windows but not with g++ on Linux. Versions 2 to 4 run on Windows, Linux and macOS.
 
 ## History
