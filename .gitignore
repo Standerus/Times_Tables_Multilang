@@ -1,0 +1,17 @@
+# Compiled programmes
+*.exe
+*.o
+*.obj
+
+# Python
+__pycache__/
+*.pyc
+
+# Created while the programmes run
+quiz_attempts/
+quiz_results/
+feedback.txt
+tmp_attempts_list.txt
+
+# Secrets
+.env
